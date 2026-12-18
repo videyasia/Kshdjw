@@ -4,14 +4,14 @@
     <meta name="monetag" content="da0d80a5c ebbd2aa5575234d8507b148">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ASUPAN TERBARU</title>
+    <title>STREAM 69</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            background-color: #09090b;
-            color: #f8fafc;
+            background-color: #fff5f7;
+            color: #1e293b;
             overflow-x: hidden;
         }
         .perspective-1000 {
@@ -28,16 +28,16 @@
             transform: rotateY(180deg);
         }
         .glass {
-            background: rgba(18, 18, 22, 0.9);
+            background: rgba(255, 255, 255, 0.92);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(59, 130, 246, 0.25);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(236, 72, 153, 0.2);
+            box-shadow: 0 10px 30px rgba(236, 72, 153, 0.08);
         }
         .glass-card {
-            background: rgba(24, 24, 27, 0.92);
+            background: rgba(255, 255, 255, 0.95);
             backdrop-filter: blur(12px);
-            border: 1px solid rgba(59, 130, 246, 0.18);
+            border: 1px solid rgba(236, 72, 153, 0.15);
         }
         .no-scrollbar::-webkit-scrollbar {
             display: none;
@@ -48,19 +48,19 @@
         }
     </style>
 </head>
-<body class="min-h-screen flex flex-col justify-between selection:bg-blue-500 selection:text-white bg-zinc-950 text-zinc-100">
+<body class="min-h-screen flex flex-col justify-between selection:bg-pink-500 selection:text-white">
 
     <!-- Top Header -->
     <header class="w-full py-6 px-4 text-center relative z-20">
         <div class="inline-block relative">
-            <h1 class="text-6xl sm:text-7xl font-black uppercase tracking-widest text-transparent select-none opacity-20 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" style="-webkit-text-stroke: 2px #facc15; z-index: 1;">
+            <h1 class="text-6xl sm:text-7xl font-black uppercase tracking-widest text-transparent select-none opacity-20 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" style="-webkit-text-stroke: 2px #ec4899; z-index: 1;">
                 VIP
             </h1>
-            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white relative" style="z-index: 10; text-shadow: 0 4px 20px rgba(59,130,246,0.35);">
-                ASUPAN TERBARU<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-yellow-400"></span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-800 relative" style="z-index: 10; text-shadow: 0 4px 20px rgba(236,72,153,0.2);">
+                STREAM <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-rose-500">69</span>
             </h2>
         </div>
-        <p class="text-xs sm:text-sm text-zinc-400 mt-2 font-medium">Pilih video favorit Anda</p>
+        <p class="text-xs sm:text-sm text-pink-600/80 mt-2 font-medium">Pilih video favorit Anda</p>
     </header>
 
     <!-- Main Container with 3D Flip Card -->
@@ -73,39 +73,39 @@
                     
                     <!-- Search Box -->
                     <div class="relative flex items-center">
-                        <input type="text" id="searchInput" placeholder="Cari video atau artis..." 
-                            class="w-full bg-zinc-900 border border-blue-500/20 rounded-2xl py-3 pl-4 pr-24 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-blue-500 transition-all">
-                        <button id="searchBtn" class="absolute right-1.5 bg-gradient-to-r from-blue-600 to-yellow-500 hover:from-blue-500 hover:to-yellow-400 text-white px-4 py-2 rounded-xl text-xs font-semibold shadow-md transition-all">
+                        <input type="text" id="searchInput" placeholder="Cari kategori atau video..." 
+                            class="w-full bg-pink-50/70 border border-pink-200 rounded-2xl py-3 pl-4 pr-24 text-sm text-slate-800 placeholder-pink-300 focus:outline-none focus:border-pink-500 transition-all">
+                        <button id="searchBtn" class="absolute right-1.5 bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-600 hover:to-rose-600 text-white px-4 py-2 rounded-xl text-xs font-semibold shadow-md transition-all">
                             Cari
                         </button>
                     </div>
 
                     <!-- Category Pills -->
                     <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1" id="categoryContainer">
-                        <button class="cat-pill active-cat px-3.5 py-1.5 rounded-xl text-xs font-medium bg-blue-600 text-white shadow-md shadow-blue-600/20 transition-all shrink-0" data-cat="Semua">Semua</button>
-                        <button class="cat-pill px-3.5 py-1.5 rounded-xl text-xs font-medium bg-zinc-800 hover:bg-zinc-700 text-zinc-300 border border-blue-500/10 transition-all shrink-0" data-cat="Viral">Viral</button>
-                        <button class="cat-pill px-3.5 py-1.5 rounded-xl text-xs font-medium bg-zinc-800 hover:bg-zinc-700 text-zinc-300 border border-blue-500/10 transition-all shrink-0" data-cat="Janda">Janda</button>
-                        <button class="cat-pill px-3.5 py-1.5 rounded-xl text-xs font-medium bg-zinc-800 hover:bg-zinc-700 text-zinc-300 border border-blue-500/10 transition-all shrink-0" data-cat="ABG">ABG</button>
-                        <button class="cat-pill px-3.5 py-1.5 rounded-xl text-xs font-medium bg-zinc-800 hover:bg-zinc-700 text-zinc-300 border border-blue-500/10 transition-all shrink-0" data-cat="Jilbab">Jilbab</button>
+                        <button class="cat-pill active-cat px-3.5 py-1.5 rounded-xl text-xs font-medium bg-pink-500 text-white shadow-md transition-all shrink-0" data-cat="Semua">Semua</button>
+                        <button class="cat-pill px-3.5 py-1.5 rounded-xl text-xs font-medium bg-pink-100 hover:bg-pink-200 text-pink-800 transition-all shrink-0" data-cat="Viral">Viral</button>
+                        <button class="cat-pill px-3.5 py-1.5 rounded-xl text-xs font-medium bg-pink-100 hover:bg-pink-200 text-pink-800 transition-all shrink-0" data-cat="Janda">Janda</button>
+                        <button class="cat-pill px-3.5 py-1.5 rounded-xl text-xs font-medium bg-pink-100 hover:bg-pink-200 text-pink-800 transition-all shrink-0" data-cat="ABG">ABG</button>
+                        <button class="cat-pill px-3.5 py-1.5 rounded-xl text-xs font-medium bg-pink-100 hover:bg-pink-200 text-pink-800 transition-all shrink-0" data-cat="Jilbab">Jilbab</button>
                     </div>
 
                     <!-- Video Grid 2x3 -->
                     <div id="videoGrid" class="grid grid-cols-2 gap-3.5"></div>
 
                     <!-- Pagination Controls -->
-                    <div id="paginationContainer" class="flex items-center justify-between pt-2 border-t border-blue-500/15 text-xs"></div>
+                    <div id="paginationContainer" class="flex items-center justify-between pt-2 border-t border-pink-100 text-xs"></div>
                 </div>
 
                 <!-- BACK SIDE: Video Player (Style sesuai referensi gambar & In-Page Push Overlay) -->
-                <div class="absolute inset-0 backface-hidden rotate-y-180 rounded-3xl overflow-hidden flex flex-col bg-[#121212] shadow-2xl border border-blue-500/25">
+                <div class="absolute inset-0 backface-hidden rotate-y-180 rounded-3xl overflow-hidden flex flex-col bg-[#121212] shadow-2xl border border-pink-500/20">
                     
                     <!-- Top Bar Player -->
-                    <div class="px-4 py-3 bg-[#1a1a1a] flex items-center justify-between border-b border-blue-500/15">
+                    <div class="px-4 py-3 bg-[#1a1a1a] flex items-center justify-between border-b border-white/5">
                         <div class="flex items-center gap-2">
-                            <span class="w-2 h-2 rounded-full bg-yellow-400 animate-pulse"></span>
-                            <span class="text-[11px] font-bold tracking-wider text-yellow-400 uppercase">NOW PLAYING</span>
+                            <span class="w-2 h-2 rounded-full bg-pink-500 animate-pulse"></span>
+                            <span class="text-[11px] font-bold tracking-wider text-pink-400 uppercase">NOW PLAYING</span>
                         </div>
-                        <button id="backToGalleryBtn" class="w-7 h-7 rounded-full bg-zinc-900 hover:bg-blue-600 text-white text-xs font-bold flex items-center justify-center border border-blue-500/20 transition-all">
+                        <button id="backToGalleryBtn" class="w-7 h-7 rounded-full bg-black/40 hover:bg-black text-white text-xs font-bold flex items-center justify-center border border-white/10 transition-all">
                             ✕
                         </button>
                     </div>
@@ -118,16 +118,16 @@
 
                         <!-- IN-PAGE PUSH OVERLAY (Menutupi pemutar video, muncul tiap 20 detik setelah 8 detik awal) -->
                         <div id="inPagePushOverlay" class="absolute inset-0 bg-black/85 backdrop-blur-md z-40 flex flex-col items-center justify-center p-5 text-center hidden transition-all duration-300">
-                            <button id="closePushBtn" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/10 hover:bg-blue-600 text-white font-bold flex items-center justify-center transition-all">
+                            <button id="closePushBtn" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold flex items-center justify-center transition-all">
                                 ✕
                             </button>
                             <div class="max-w-xs space-y-3 cursor-pointer" onclick="triggerSmartlink()">
-                                <div class="w-12 h-12 rounded-full bg-yellow-400/20 border border-yellow-400/40 mx-auto flex items-center justify-center text-yellow-400 text-xl font-bold">
+                                <div class="w-12 h-12 rounded-full bg-pink-500/20 border border-pink-500/40 mx-auto flex items-center justify-center text-pink-400 text-xl font-bold">
                                     ▶
                                 </div>
                                 <h4 class="text-white font-bold text-sm leading-snug">Lanjutkan Menonton Video Full HD & Unduh File</h4>
-                                <p class="text-zinc-400 text-xs">Ketuk tombol di bawah untuk membuka pemutar kualitas tinggi tanpa batas.</p>
-                                <div class="bg-gradient-to-r from-blue-600 to-yellow-500 hover:from-blue-500 hover:to-yellow-400 text-white font-extrabold text-xs py-2.5 px-4 rounded-xl shadow-lg transition-all inline-block">
+                                <p class="text-slate-400 text-xs">Ketuk tombol di bawah untuk membuka pemutar kualitas tinggi tanpa batas.</p>
+                                <div class="bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-600 hover:to-rose-600 text-white font-extrabold text-xs py-2.5 px-4 rounded-xl shadow-lg transition-all inline-block">
                                     ► Watch Full HD / Download
                                 </div>
                             </div>
@@ -136,15 +136,15 @@
                     </div>
 
                     <!-- Bottom Details like Reference Image -->
-                    <div class="p-4 bg-[#161616] border-t border-blue-500/15 flex flex-col gap-2.5">
+                    <div class="p-4 bg-[#161616] border-t border-white/5 flex flex-col gap-2.5">
                         <div class="flex items-center justify-between">
-                            <span id="playerVideoTitle" class="text-xs font-bold text-white line-clamp-1">Judul Video</span>
-                            <span class="bg-yellow-400/15 text-yellow-400 border border-yellow-400/30 text-[10px] px-2 py-0.5 rounded-md font-semibold">New</span>
+                            <span id="playerVideoCat" class="text-[11px] font-semibold text-pink-400 uppercase tracking-wider">Kategori</span>
+                            <span class="bg-pink-500/10 text-pink-400 border border-pink-500/20 text-[10px] px-2 py-0.5 rounded-md font-semibold">New</span>
                         </div>
-                        <div class="flex items-center justify-between text-[11px] text-zinc-400">
+                        <div class="flex items-center justify-between text-[11px] text-slate-400">
                             <span>My Videos Official</span>
                         </div>
-                        <button onclick="triggerSmartlink()" class="w-full mt-1 bg-gradient-to-r from-blue-600 to-yellow-500 hover:from-blue-500 hover:to-yellow-400 text-white font-bold py-2.5 rounded-xl text-xs shadow-md transition-all flex items-center justify-center gap-1.5">
+                        <button onclick="triggerSmartlink()" class="w-full mt-1 bg-gradient-to-r from-pink-500 to-rose-600 hover:from-pink-600 hover:to-rose-700 text-white font-bold py-2.5 rounded-xl text-xs shadow-md transition-all flex items-center justify-center gap-1.5">
                             <span>▶ Watch Full HD / Download</span>
                         </button>
                     </div>
@@ -156,15 +156,15 @@
     </main>
 
     <!-- Footer -->
-    <footer class="w-full py-4 text-center text-xs text-zinc-500 border-t border-blue-500/15 bg-zinc-950">
-        &copy; 2026 Gallery Videos XXX. All rights reserved.
+    <footer class="w-full py-4 text-center text-xs text-pink-400 border-t border-pink-100 bg-white">
+        &copy; 2026 STREAM 69. All rights reserved.
     </footer>
 
     <script>
         // Smartlink URLs
         const smartlinks = [
-            "https://uplcm.com/4/11744117",
-            "https://uplcm.com/4/11744117"
+            "https://www.profitableratecpmnetwork.com/agijdjkf?key=b68403d796344c04660419b144a9cea4",
+            "https://www.profitableratecpmnetwork.com/agijdjkf?key=b68403d796344c04660419b144a9cea4"
         ];
         let smartlinkIndex = 0;
 
@@ -174,18 +174,31 @@
             window.open(url, '_blank');
         }
 
-        // Database Video (Gambar, Judul & Link Video Terbaru)
+        // Fallback thumbnail untuk item yang belum memiliki link gambar
+        const fallbackThumb = "https://m996yefd.s1q2105.com/thumbnail/5IvS0nMs9v/4oJfT7rSTbguT.jpg";
+
+        // Database Video (20 Video)
         const videosData = [
-            { id: 1, title: "Rahasia Malam Yang Bikin Candu", video: "https://vidara.to/e/Wm4h5GwOWvb3R", gambar: "https://i.ibb.co.com/p6gY6pzH/Miss-AL-yang-lagi-viral-link-videonya-ada-dibawah-atau-dideskripsi.jpg", durasi: "5:21", cat: "Viral" },
-            { id: 2, title: "Tatapan Manja Bikin Salah Fokus", video: "https://vidara.to/e/UzLBGSkKvbCHs", gambar: "https://i.ibb.co.com/207FHmBs/d3b02e33-cba4-463d-81f1-b6d664e9b1ed.jpg", durasi: "8:18", cat: "Janda" },
-            { id: 3, title: "Pesona Tersembunyi Paling Dicari", video: "https://vidara.to/e/A80pZQ2QbrNeU", gambar: "https://i.ibb.co.com/JW7FTysb/Selamat-Sore-Sayang.jpg", durasi: "7:58", cat: "Janda" },
-            { id: 4, title: "Gaya Santai Penuh Kejutan", video: "https://vidara.to/e/0gi9jccx8DZa5", gambar: "https://i.ibb.co.com/5WT6NhMh/Kamu-Gemesin-Tau.jpg", durasi: "8:06", cat: "ABG" },
-            { id: 5, title: "Cuplikan Panas Paling Viral", video: "https://vidara.to/e/FPXNKHWWAofk5", gambar: "https://i.ibb.co.com/nN9qjVnZ/Umi-No-Hijab.jpg", durasi: "4:47", cat: "Viral" },
-            { id: 6, title: "Momen Privat Bikin Deg-Degan", video: "https://vidara.to/e/hbOrYFAhguUmt", gambar: "https://i.ibb.co.com/SD0f3DHS/73323616-2f0b-4e1a-9f03-ad552ee8933e.jpg", durasi: "1:23", cat: "Viral" },
-            { id: 7, title: "Aksi Berani Bikin Gagal Fokus", video: "https://vidara.to/e/eptVkbdLO6ocI", gambar: "https://i.ibb.co.com/tpBSFCCZ/Video-panas-LINK-DI-BIO.jpg", durasi: "3:20", cat: "Janda" },
-            { id: 8, title: "Pesona Polos Yang Bikin Penasaran", video: "https://vidara.to/e/5Sv0qn6TUjEFw", gambar: "https://i.ibb.co.com/fVNHhw4X/VIDEO-VIRAL-LINK-DI-BIO-KU.jpg", durasi: "2:28", cat: "ABG" },
-            { id: 9, title: "Pesona Anggun Bikin Hati Bergetar", video: "https://vidara.to/e/QO9MlEycJSb9e", gambar: "https://i.ibb.co.com/2YhT0xf0/Cute-Stylish-Fashion-Looks-to-Explore.jpg", durasi: "5:52", cat: "Jilbab" },
-            { id: 10, title: "Senyum Ayu Bikin Susah Berpaling", video: "https://vidara.to/e/sji2Thb1olAaU", gambar: "https://i.ibb.co.com/JRGLyHqf/1795583063301.jpg", durasi: "9:33", cat: "Jilbab" }
+            { id: 1, video: "https://vidara.to/e/p0OK9vZtYDcnC", gambar: fallbackThumb, durasi: "05:10", cat: "Viral" },
+            { id: 2, video: "https://vidara.to/e/4oJfT7rSTbguT", gambar: "https://m996yefd.s1q2105.com/thumbnail/5IvS0nMs9v/4oJfT7rSTbguT.jpg", durasi: "06:24", cat: "Janda" },
+            { id: 3, video: "https://vidara.to/e/CN1r2Bbduo7db", gambar: "https://m996yefd.s1q2105.com/thumbnail/jGmRdgsbeg/CN1r2Bbduo7db.jpg", durasi: "04:45", cat: "Janda" },
+            { id: 4, video: "https://vidara.to/e/boBUrWRhFdYvf", gambar: "https://m996yefd.s1q2105.com/thumbnail/lDxYQJBtmo/boBUrWRhFdYvf.jpg", durasi: "07:12", cat: "ABG" },
+            { id: 5, video: "https://vidara.to/e/JbIrh6GhGnuix", gambar: "https://m996yefd.s1q2105.com/thumbnail/uSJLDvyq7T/JbIrh6GhGnuix.jpg", durasi: "03:58", cat: "Viral" },
+            { id: 6, video: "https://vidara.to/e/sNO2oO7MfMlAn", gambar: "https://m996yefd.s1q2105.com/thumbnail/Itg853Ve6Z/sNO2oO7MfMlAn.jpg", durasi: "08:05", cat: "Viral" },
+            { id: 7, video: "https://vidara.to/e/DR5V73Fl7tPuY", gambar: "https://m996yefd.s1q2105.com/thumbnail/CKpVKWZBOG/DR5V73Fl7tPuY.jpg", durasi: "05:33", cat: "Janda" },
+            { id: 8, video: "https://vidara.to/e/exsQpgAKc2TEF", gambar: "https://m996yefd.s1q2105.com/thumbnail/uu9rkme7Zu/exsQpgAKc2TEF.jpg", durasi: "04:19", cat: "ABG" },
+            { id: 9, video: "https://vidara.to/e/w7h4R2NyE7sgJ", gambar: "https://m996yefd.s1q2105.com/thumbnail/Mlk4JBumeh/w7h4R2NyE7sgJ.jpg", durasi: "06:41", cat: "Jilbab" },
+            { id: 10, video: "https://vidara.to/e/tjXsn2nFzppcH", gambar: "https://m996yefd.s1q2105.com/thumbnail/KOiPH3IoBf/tjXsn2nFzppcH.jpg", durasi: "09:14", cat: "Jilbab" },
+            { id: 11, video: "https://vidara.to/e/8gtI8obCUCv3r", gambar: fallbackThumb, durasi: "03:42", cat: "Viral" },
+            { id: 12, video: "https://vidara.to/e/CBu3q6YMXUBzj", gambar: "https://m996yefd.s1q2105.com/thumbnail/odFcX9skdH/CBu3q6YMXUBzj.jpg", durasi: "05:56", cat: "Janda" },
+            { id: 13, video: "https://vidara.to/e/7LMU3D5ywMguy", gambar: "https://m996yefd.s1q2105.com/thumbnail/ewphaslxm4/7LMU3D5ywMguy.jpg", durasi: "07:28", cat: "ABG" },
+            { id: 14, video: "https://vidara.to/e/xQcMRwQo8k2Hx", gambar: "https://m996yefd.s1q2105.com/thumbnail/qpp8Axlaoh/xQcMRwQo8k2Hx.jpg", durasi: "04:11", cat: "Viral" },
+            { id: 15, video: "https://vidara.to/e/lJIogCfRfPzvw", gambar: "https://m996yefd.s1q2105.com/thumbnail/RRBLePV47K/lJIogCfRfPzvw.jpg", durasi: "06:09", cat: "Jilbab" },
+            { id: 16, video: "https://vidara.to/e/DEX2c4xWbztlG", gambar: "https://m996yefd.s1q2105.com/thumbnail/yhpi80xk0S/DEX2c4xWbztlG.jpg", durasi: "08:47", cat: "Janda" },
+            { id: 17, video: "https://vidara.to/e/Cc4A9X7DKIA0I", gambar: fallbackThumb, durasi: "02:55", cat: "ABG" },
+            { id: 18, video: "https://vidara.to/e/1LEzmh79MfALi", gambar: "https://m996yefd.s1q2105.com/thumbnail/Tfe7LDa25X/1LEzmh79MfALi.jpg", durasi: "05:18", cat: "Viral" },
+            { id: 19, video: "https://vidara.to/e/etUB1QOfuqEii", gambar: "https://m996yefd.s1q2105.com/thumbnail/Panmqfhqo9/etUB1QOfuqEii.jpg", durasi: "07:04", cat: "Jilbab" },
+            { id: 20, video: "https://vidara.to/e/pGk5NQO7FYUR2", gambar: "https://m996yefd.s1q2105.com/thumbnail/SOt1xc4XtG/pGk5NQO7FYUR2.jpg", durasi: "06:30", cat: "Janda" }
         ];
 
         let currentPage = 1;
@@ -201,16 +214,16 @@
         const cardContainer = document.getElementById('cardContainer');
         const cardInner = document.getElementById('cardInner');
         const mainVideoPlayer = document.getElementById('mainVideoPlayer');
-        const playerVideoTitle = document.getElementById('playerVideoTitle');
+        const playerVideoCat = document.getElementById('playerVideoCat');
         const backToGalleryBtn = document.getElementById('backToGalleryBtn');
         const inPagePushOverlay = document.getElementById('inPagePushOverlay');
         const closePushBtn = document.getElementById('closePushBtn');
 
-        // Render Gallery Grid
+        // Render Gallery Grid (tanpa judul gambar)
         function renderGallery() {
             let filtered = videosData.filter(item => {
                 let matchCat = currentCategory === "Semua" || item.cat === currentCategory;
-                let matchSearch = item.title.toLowerCase().includes(searchQuery.toLowerCase());
+                let matchSearch = item.cat.toLowerCase().includes(searchQuery.toLowerCase()) || String(item.id).includes(searchQuery);
                 return matchCat && matchSearch;
             });
 
@@ -223,12 +236,12 @@
             videoGrid.innerHTML = "";
             paginatedItems.forEach(item => {
                 let card = document.createElement('div');
-                card.className = "group relative aspect-[3/4] rounded-2xl overflow-hidden glass-card cursor-pointer shadow-lg hover:border-yellow-400 transition-all duration-300";
+                card.className = "group relative aspect-[3/4] rounded-2xl overflow-hidden glass-card cursor-pointer shadow-lg hover:border-pink-500/50 transition-all duration-300";
                 card.innerHTML = `
-                    <img src="${item.gambar}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/30 to-transparent flex flex-col justify-end p-2.5">
-                        <span class="text-[10px] font-mono text-yellow-400 font-semibold mb-0.5">${item.durasi}</span>
-                        <h3 class="text-xs font-bold text-white line-clamp-2 leading-snug">${item.title}</h3>
+                    <img src="${item.gambar}" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end justify-between p-2.5">
+                        <span class="text-[10px] font-semibold bg-pink-500/80 text-white px-2 py-0.5 rounded-md">${item.cat}</span>
+                        <span class="text-[10px] font-mono text-pink-300 font-semibold">${item.durasi}</span>
                     </div>
                 `;
                 card.addEventListener('click', () => {
@@ -239,16 +252,16 @@
             });
 
             paginationContainer.innerHTML = `
-                <button onclick="changePage(${currentPage - 1})" ${currentPage === 1 ? 'disabled class="text-zinc-600 cursor-not-allowed px-2 py-1"' : 'class="text-yellow-400 hover:text-yellow-300 px-2 py-1 font-semibold"'}>Prev</button>
-                <span class="text-zinc-400 font-medium">Hal ${currentPage} dari ${totalPages}</span>
-                <button onclick="changePage(${currentPage + 1})" ${currentPage >= totalPages ? 'disabled class="text-zinc-600 cursor-not-allowed px-2 py-1"' : 'class="text-yellow-400 hover:text-yellow-300 px-2 py-1 font-semibold"'}>Next</button>
+                <button onclick="changePage(${currentPage - 1})" ${currentPage === 1 ? 'disabled class="text-pink-300 cursor-not-allowed px-2 py-1"' : 'class="text-pink-600 hover:text-pink-800 px-2 py-1 font-semibold"'}>Prev</button>
+                <span class="text-pink-700 font-medium">Hal ${currentPage} dari ${totalPages}</span>
+                <button onclick="changePage(${currentPage + 1})" ${currentPage >= totalPages ? 'disabled class="text-pink-300 cursor-not-allowed px-2 py-1"' : 'class="text-pink-600 hover:text-pink-800 px-2 py-1 font-semibold"'}>Next</button>
             `;
         }
 
         function changePage(page) {
             let filtered = videosData.filter(item => {
                 let matchCat = currentCategory === "Semua" || item.cat === currentCategory;
-                let matchSearch = item.title.toLowerCase().includes(searchQuery.toLowerCase());
+                let matchSearch = item.cat.toLowerCase().includes(searchQuery.toLowerCase()) || String(item.id).includes(searchQuery);
                 return matchCat && matchSearch;
             });
             let totalPages = Math.ceil(filtered.length / itemsPerPage);
@@ -262,11 +275,11 @@
         document.querySelectorAll('.cat-pill').forEach(btn => {
             btn.addEventListener('click', (e) => {
                 document.querySelectorAll('.cat-pill').forEach(b => {
-                    b.classList.remove('bg-blue-600', 'text-white', 'shadow-md', 'shadow-blue-600/20');
-                    b.classList.add('bg-zinc-800', 'text-zinc-300');
+                    b.classList.remove('bg-pink-500', 'text-white', 'shadow-md');
+                    b.classList.add('bg-pink-100', 'text-pink-800');
                 });
-                e.target.classList.remove('bg-zinc-800', 'text-zinc-300');
-                e.target.classList.add('bg-blue-600', 'text-white', 'shadow-md', 'shadow-blue-600/20');
+                e.target.classList.remove('bg-pink-100', 'text-pink-800');
+                e.target.classList.add('bg-pink-500', 'text-white', 'shadow-md');
                 currentCategory = e.target.getAttribute('data-cat');
                 currentPage = 1;
                 renderGallery();
@@ -279,7 +292,7 @@
             currentPage = 1;
             renderGallery();
         });
-        searchInput.addEventListener('keyup', (e) => {
+        searchInput.addEventListener('keyup', () => {
             searchQuery = searchInput.value.trim();
             currentPage = 1;
             renderGallery();
@@ -289,7 +302,7 @@
         function openPlayer(item) {
             cardInner.classList.add('rotate-y-180');
             mainVideoPlayer.src = item.video;
-            playerVideoTitle.textContent = item.title;
+            playerVideoCat.textContent = item.cat;
             inPagePushOverlay.classList.add('hidden');
 
             // Clear previous interval if any
